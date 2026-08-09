@@ -1,0 +1,419 @@
+:root{
+    --couleur_primaire : rgb(79, 0, 153);
+    --couleur_primaire_tpr : rgba(79, 0, 153, 0.171);
+    --couleur_primaire_tpr2: rgba(79, 0, 153, 0.47);
+    --couleur_primaire_tpr3: rgba(79, 0, 153, 0.637);
+    --couleur_secondaire : rgb(44, 1, 154);
+    --couleur_principale : rgb(4, 0, 20);
+    --couleur_principale_claire : rgb(253, 253, 255);
+}
+
+@font-face {
+    font-family: "Alpino";
+    src: url("../assets/font/Alpino_Complete/Alpino-Regular.woff")
+    format("woff");
+    font-weight: 400;
+    font-style: normal;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+header{
+    top: 0;
+    left: 0;
+    right: 0;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    z-index: 1000;
+}
+
+.claire{
+    background: var(--couleur_principale_claire);
+    color: var(--couleur_principale);
+}
+
+.claire_txt{
+    color: var(--couleur_principale);
+}
+
+.logo_header{
+    width: clamp(1.4rem,4vw,3rem);
+}
+
+.nav_bar{
+    display: flex;
+    padding-block: clamp(0.2rem,0.5vw,1rem);
+    padding-inline: clamp(1rem,4vw,3rem);
+    background-color: var(--couleur_primaire_tpr);
+    border-radius: 50vw;
+    width: fit-content;
+    border: 2px solid var(--couleur_primaire_tpr2);
+}
+
+.nav_bar ul{
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.nav_bar ul a{
+    text-decoration: none;
+    color: white;
+    font-size: clamp(1rem,2vw,1.1rem);
+}
+
+.hdr_end{
+    padding-block: clamp(1rem,3vh,2rem);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.hdr_end button{
+    padding: clamp(0.5rem,1vw,1rem);
+     background:linear-gradient(
+        90deg,
+        rgb(79, 0, 153),rgb(44, 1, 154)
+    );
+    margin-right:10px ;
+    border-radius: 50vh;
+    border: none;
+    cursor: pointer;
+    font-size: clamp(0.5rem,3vw,1rem);
+}
+
+.menu{
+    display: none;
+}
+
+.cv{
+    
+    color: white;
+    padding: clamp(0.5rem,1vw,1rem);
+    background:linear-gradient(
+        90deg,
+        rgb(79, 0, 153),rgb(44, 1, 154)
+    );
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.cv a{
+    color: white;
+    text-decoration: none;
+}
+
+section{
+    width: 100%;
+    min-height: 100vh;
+    padding: clamp(1.2rem,6vw,2.2rem);
+    color: white;
+}
+
+.hero{
+    margin-top:clamp(1rem, 3vw,2rem);
+    display: flex;
+    padding-bottom:0;
+}
+
+.hero1{
+    width: 48%;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero1 span{
+    color:var(--couleur_primaire)
+    /*background: linear-gradient(
+        blue,purple
+    );*/
+}
+
+.fond_hero{
+    position: relative;
+}
+
+.fond_hero::after{
+    content: '';
+   width: clamp(1.5rem,5vw,5rem);
+    height: clamp(1.5rem,5vw,5rem);
+    position: absolute;
+    background: rgb(225, 0, 210);
+    border-radius: 50%;
+    filter:blur(100px);
+    top: 60%;
+    left: 50%;
+    z-index: -1;
+}
+
+.fond_hero::before{
+    content: '';
+    width: clamp(1.5rem,5vw,5rem);
+    height: clamp(1.5rem,5vw,5rem);
+    position: absolute;
+    background: rgb(0, 200, 255);
+    border-radius: 50%;
+    filter:blur(100px);
+    top: 40%;
+    left: 20%;
+    z-index: -2;
+}
+
+.hero2{
+    width: 52%;
+    display:flex;
+    margin-top: auto;
+    justify-content: center;
+
+}
+
+.heroimg{
+    position:relative;
+    overflow: hidden;
+
+}
+
+.heroimg img{
+    width: clamp(4rem,50vw,40rem);
+    display:block;
+    margin-top: auto;
+    position: relative;
+}
+
+.heroimg::after{
+    content: '';
+    width: clamp(1.5rem,40vw,5rem);
+    height: clamp(1.5rem,40vw,5rem);
+    position: absolute;
+    background: rgb(225, 0, 210);
+    border-radius: 50%;
+    filter:blur(70px);
+    top: 30%;
+    left: 30%;
+    z-index: -1;
+}
+
+.heroimg::before{
+    content: '';
+    width: clamp(1.5rem,40vw,5rem);
+    height: clamp(1.5rem,40vw,5rem);
+    position: absolute;
+    background: rgb(0, 200, 255);
+    border-radius: 50%;
+    filter:blur(70px);
+    top: 50%;
+    left: 65%;
+    z-index: -2;
+}
+
+.lien_hero{
+    width:100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 15px;
+}
+
+.lien_hero a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    text-decoration: none;
+    border: 2px ;
+}
+
+.lien_hero a svg{
+    font-size: 2.5rem;
+    width: 2rem;
+    border-radius: 50vw;
+    border: 2px var(--couleur_primaire);
+}
+
+.button_hero{
+    display: flex;
+    padding: clamp(1rem,2vw,1rem);
+    align-items: center;
+    width: 100%;
+    gap: clamp(10px,4vw,20px);
+}
+
+.flutter_logo{
+    padding-inline: clamp(0.5rem,1.5vw,1rem);
+    padding-block: clamp(0.5rem,1.5vw,1rem);
+    background-color: var(--couleur_principale);
+    border: 1px solid var(--couleur_primaire_tpr);
+    display: flex;
+    border-radius: 15px;
+    box-shadow: 10px 5px 20px var(--couleur_primaire_tpr);
+    transition: 0.3s;
+    justify-content: center;
+    align-content: center;
+    gap: 10px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.flutter_logo img{
+    transform: scale(1.1);
+    width: clamp(2rem,8vw,3rem);
+}
+
+.flutter_logo:hover{
+    box-shadow: 0px 1px 30px var(--couleur_primaire_tpr2);
+}
+
+.section_apropos{
+    border-top: 3px solid rgb(7, 0, 37);
+    background-color:var(--couleur_principale);
+}
+
+h1{
+    color: white;
+    font-family: "Alpino";
+    font-size: clamp(2.5rem, 5vw,4.5rem);
+    text-align : 1
+}
+
+h2{
+    color: white;
+    font-family: "Alpino";
+    font-size: clamp(1.5rem, 3.5vw,2.5rem);
+}
+
+h3{
+    color:var(--couleur_primaire);
+    font-size: clamp(1rem,5vw,2rem);
+}
+
+h4{
+    color:var(--couleur_primaire);
+    font-size: clamp(0.5rem,2vw,1.2rem);
+    font-weight: bold;
+    padding: clamp(0.2rem,1.5vw,0.4rem);
+    margin-block: clamp(0.5rem,1.5vw,1rem);
+    background-color: var(--couleur_primaire_tpr);
+    width:fit-content;
+    border-radius: 8px;
+}
+
+p{
+    font-size: clamp(1.3rem,1vw,0.3rem);
+    padding-block: clamp(1rem,3vh,2rem);
+}
+
+body{
+    background-color: rgb(4, 0, 20);
+    font-family: "Alpino",sans-serif;
+    overflow-x: hidden;
+}
+
+@media (max-width : 880px) {
+
+    section{
+        display: flex;
+        padding-top: clamp(4rem,10vw,6rem);
+    }
+
+
+    h1{
+        color: white;
+        font-family: "Alpino";
+        font-size: clamp(2rem, 6vw,4rem);
+        text-align : 1;
+    }
+
+    h2{
+        color: white;
+        font-family: "Alpino";
+        font-size: clamp(1.5rem, 3vw,3rem);
+    }
+
+    h3{
+        color:var(--couleur_primaire);
+        font-size: clamp(1rem,5vw,2rem);
+    }
+
+    h4{
+        color:var(--couleur_primaire);
+        font-size: clamp(0.5rem,2vw,1.2rem);
+        font-weight: bold;
+        padding: clamp(0.2rem,1.5vw,0.4rem);
+        margin-block: clamp(0.5rem,1.5vw,1rem);
+        background-color: var(--couleur_primaire_tpr);
+        width:fit-content;
+        border-radius: 8px;
+    }
+
+    p{
+        font-size: clamp(1rem, 2vw,1.5rem);
+        padding-block: clamp(1rem,3vh,2rem);
+    }
+
+    .cv{
+        display: none;
+    }
+
+    .nav_bar ul{
+        display: none;
+    }
+
+    .menu{
+        padding-inline: clamp(2rem,5vw,3rem);
+        padding-block: clamp(2rem,5vw,3rem);
+        background: linear-gradient(
+            90deg,
+            var(--couleur_primaire),
+            var(--couleur_principale)
+        );
+    }
+
+    .nav_bar{
+        background: none;
+    }
+
+    .hero{
+        flex-direction: column;
+    }
+
+    .hero1{
+        width : 100%;
+    }
+
+    .heroimg::after{
+        width: clamp(1rem,30vw,3rem);
+        height: clamp(1rem,30vw,3rem);
+    }
+
+    .heroimg::before{
+        width: clamp(1rem,30vw,3rem);
+        height: clamp(1rem,30vw,3rem);
+    }
+
+    .hero2{
+        width : 100%;
+    }
+
+    .button_hero{
+        display: flex;
+        justify-content: start;
+        gap: clamp(10px,4vw,20px);
+    }
+}
