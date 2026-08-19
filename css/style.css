@@ -4,7 +4,7 @@
     --couleur_primaire_tpr2: rgba(79, 0, 153, 0.47);
     --couleur_primaire_tpr3: rgba(79, 0, 153, 0.637);
     --couleur_secondaire : rgb(44, 1, 154);
-    --couleur_principale : rgb(4, 0, 20);
+    --couleur_principale : rgb(3, 0, 12);
     --couleur_principale_claire : rgb(253, 253, 255);
 }
 
@@ -39,6 +39,17 @@ header{
     z-index: 1000;
 }
 
+.moi{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+header p{
+    color: white;
+}
+
 .claire{
     background: var(--couleur_principale_claire);
     color: var(--couleur_principale);
@@ -49,7 +60,7 @@ header{
 }
 
 .logo_header{
-    width: clamp(1.4rem,4vw,3rem);
+    width: clamp(2.5rem,4vw,3rem);
 }
 
 .nav_bar{
@@ -127,6 +138,7 @@ section{
     margin-top:clamp(1rem, 3vw,2rem);
     display: flex;
     padding-bottom:0;
+    padding-right: 0;
 }
 
 .hero1{
@@ -148,32 +160,6 @@ section{
     position: relative;
 }
 
-.fond_hero::after{
-    content: '';
-   width: clamp(1.5rem,5vw,5rem);
-    height: clamp(1.5rem,5vw,5rem);
-    position: absolute;
-    background: rgb(225, 0, 210);
-    border-radius: 50%;
-    filter:blur(100px);
-    top: 60%;
-    left: 50%;
-    z-index: -1;
-}
-
-.fond_hero::before{
-    content: '';
-    width: clamp(1.5rem,5vw,5rem);
-    height: clamp(1.5rem,5vw,5rem);
-    position: absolute;
-    background: rgb(0, 200, 255);
-    border-radius: 50%;
-    filter:blur(100px);
-    top: 40%;
-    left: 20%;
-    z-index: -2;
-}
-
 .hero2{
     width: 52%;
     display:flex;
@@ -185,7 +171,6 @@ section{
 .heroimg{
     position:relative;
     overflow: hidden;
-
 }
 
 .heroimg img{
@@ -195,89 +180,111 @@ section{
     position: relative;
 }
 
-.heroimg::after{
+.fond_hero::after{
     content: '';
-    width: clamp(1.5rem,40vw,5rem);
-    height: clamp(1.5rem,40vw,5rem);
+    width: clamp(1.5rem,50vw,6rem);
+    height: clamp(1.5rem,50vw,6rem);
     position: absolute;
     background: rgb(225, 0, 210);
     border-radius: 50%;
-    filter:blur(70px);
-    top: 30%;
-    left: 30%;
+    filter:blur(100px);
+    top: 1%;
+    left: 1%;
     z-index: -1;
+    opacity: 0.5;
 }
 
 .heroimg::before{
     content: '';
-    width: clamp(1.5rem,40vw,5rem);
-    height: clamp(1.5rem,40vw,5rem);
+    width: clamp(1.5rem,70vw,8rem);
+    height: clamp(1.5rem,70vw,8rem);
     position: absolute;
     background: rgb(0, 200, 255);
     border-radius: 50%;
-    filter:blur(70px);
-    top: 50%;
-    left: 65%;
+    filter:blur(100px);
+    top: 99%;
+    left: 99%;
     z-index: -2;
 }
 
 .lien_hero{
     width:100%;
-    display: flex;
-    justify-content: start;
+    display: inline-block;
+    height: clamp(2rem,6vh,3rem);
     align-items: center;
     gap: 15px;
 }
 
-.lien_hero a{
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    width: 60px;
-    height: 60px;
-    text-decoration: none;
-    border: 2px ;
+.button{
+    display: inline-block;
+    height: 50px;
+    width: 50px;
+    float: left;
+    margin: 0 5px;
+    background: var(--couleur_primaire_tpr);
+    border-radius: 20px;
+    cursor: pointer;
 }
+
 
 .lien_hero a svg{
     font-size: 2.5rem;
-    width: 2rem;
-    border-radius: 50vw;
-    border: 2px var(--couleur_primaire);
+    width:1.5rem;
+    height:1.5rem;
+    color: rgb(59, 22, 145);;
+    border: 2px solid rgb(16, 0, 46);
+    border-radius: 50%;
+    background-color: rgb(7, 2, 33);
 }
 
 .button_hero{
-    display: flex;
-    padding: clamp(1rem,2vw,1rem);
-    align-items: center;
-    width: 100%;
-    gap: clamp(10px,4vw,20px);
+   display: flex;
+   width: 100%;
+   height: clamp(3rem,10vh,5rem);
+   gap: clamp(10px,20px,30px);
+   align-items: center;
+   justify-content: start;
+   margin-top: clamp(1rem,3vh,2rem);
 }
 
 .flutter_logo{
-    padding-inline: clamp(0.5rem,1.5vw,1rem);
-    padding-block: clamp(0.5rem,1.5vw,1rem);
-    background-color: var(--couleur_principale);
-    border: 1px solid var(--couleur_primaire_tpr);
-    display: flex;
-    border-radius: 15px;
-    box-shadow: 10px 5px 20px var(--couleur_primaire_tpr);
-    transition: 0.3s;
-    justify-content: center;
-    align-content: center;
-    gap: 10px;
-    cursor: pointer;
+    
+    padding-inline: clamp(0.2rem,2vh,1rem);
+    padding-block: clamp(0.2rem,2vh,1rem);
+    height: fit-content;
+    width: fit-content;
     overflow: hidden;
-    transition: 0.3s;
-}
-
-.flutter_logo img{
-    transform: scale(1.1);
-    width: clamp(2rem,8vw,3rem);
+    background-color: var(--couleur_principale);
+    border: 2px solid var(--couleur_primaire_tpr);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 1rem;
+    cursor: pointer;
+    box-shadow: 5px 5px 10px rgba(8, 0, 39, 0.443);
+    float: left;
+    transition:0.5s;
 }
 
 .flutter_logo:hover{
-    box-shadow: 0px 1px 30px var(--couleur_primaire_tpr2);
+    box-shadow: 0 0 10px rgba(8, 0, 39, 0.443);
+    transform: scale(1.1);  
+    background-color: var(--couleur_primaire_tpr);
+    
+}
+
+.flutter_logo img{
+    height: clamp(1rem,4vh,4rem);
+    width: clamp(1rem,4vh,4rem);
+    line-height :clamp(3rem,10vh,5rem);;
+}
+
+.flutter_logo span{
+    color: white;
+    font-size: clamp(1rem,3vw,2rem);
+    font-weight: 500;
+    margin-left: 10px;
 }
 
 .section_apropos{
@@ -288,14 +295,14 @@ section{
 h1{
     color: white;
     font-family: "Alpino";
-    font-size: clamp(2.5rem, 5vw,4.5rem);
+    font-size: clamp(2.2rem, 5vw,4.5rem);
     text-align : 1
 }
 
 h2{
     color: white;
     font-family: "Alpino";
-    font-size: clamp(1.5rem, 3.5vw,2.5rem);
+    font-size: clamp(1.3rem, 3.2vw,2.2rem);
 }
 
 h3{
@@ -305,7 +312,7 @@ h3{
 
 h4{
     color:var(--couleur_primaire);
-    font-size: clamp(0.5rem,2vw,1.2rem);
+    font-size: clamp(1rem,3vw,1.5rem);
     font-weight: bold;
     padding: clamp(0.2rem,1.5vw,0.4rem);
     margin-block: clamp(0.5rem,1.5vw,1rem);
@@ -320,46 +327,16 @@ p{
 }
 
 body{
-    background-color: rgb(4, 0, 20);
+    background-color: var(--couleur_principale);
     font-family: "Alpino",sans-serif;
     overflow-x: hidden;
 }
 
-@media (max-width : 880px) {
+@media (max-width : 800px) {
 
     section{
         display: flex;
-        padding-top: clamp(4rem,10vw,6rem);
-    }
-
-
-    h1{
-        color: white;
-        font-family: "Alpino";
-        font-size: clamp(2rem, 6vw,4rem);
-        text-align : 1;
-    }
-
-    h2{
-        color: white;
-        font-family: "Alpino";
-        font-size: clamp(1.5rem, 3vw,3rem);
-    }
-
-    h3{
-        color:var(--couleur_primaire);
-        font-size: clamp(1rem,5vw,2rem);
-    }
-
-    h4{
-        color:var(--couleur_primaire);
-        font-size: clamp(0.5rem,2vw,1.2rem);
-        font-weight: bold;
-        padding: clamp(0.2rem,1.5vw,0.4rem);
-        margin-block: clamp(0.5rem,1.5vw,1rem);
-        background-color: var(--couleur_primaire_tpr);
-        width:fit-content;
-        border-radius: 8px;
+        padding-top: 4.5rem
     }
 
     p{
@@ -371,19 +348,33 @@ body{
         display: none;
     }
 
+    .nav_bar{
+        background: none;
+        border: none;
+        padding-block: 0;
+        padding-inline: 0;
+    }
+
     .nav_bar ul{
         display: none;
     }
 
     .menu{
-        padding-inline: clamp(2rem,5vw,3rem);
-        padding-block: clamp(2rem,5vw,3rem);
+        display: block;
+        border: none;
+        font-size: clamp(1rem,3vh,2rem);
+        padding-inline: clamp(1rem,4vw,2rem);
+        padding-block: clamp(0.5rem,1vw,1rem);
         background: linear-gradient(
             90deg,
             var(--couleur_primaire),
-            var(--couleur_principale)
+            var(--couleur_secondaire)
         );
+        border-radius: 10px;
+        color: white;
     }
+
+
 
     .nav_bar{
         background: none;
@@ -391,24 +382,39 @@ body{
 
     .hero{
         flex-direction: column;
+        padding-right:clamp(1.2rem,3vw,2.2rem);
     }
 
     .hero1{
+        width: 100%;
+
+    }
+
+    .hero2{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
         width : 100%;
     }
 
-    .heroimg::after{
-        width: clamp(1rem,30vw,3rem);
-        height: clamp(1rem,30vw,3rem);
+    .heroimg{
+        margin-top: auto;
+        width: 100%;
     }
 
-    .heroimg::before{
-        width: clamp(1rem,30vw,3rem);
-        height: clamp(1rem,30vw,3rem);
+    .heroimg img{
+        width: 85vw;
     }
 
     .hero2{
         width : 100%;
+    }
+
+    .heroimg::before{
+        content: '';
+        width:0;
+        height:0;
     }
 
     .button_hero{

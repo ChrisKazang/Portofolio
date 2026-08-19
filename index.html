@@ -10,13 +10,14 @@
 </head>
 <script src="https://kit.fontawesome.com/3df869a3dc.js" crossorigin="anonymous"></script>
 <header id="header">
-    <a href="#accueil">
-        <img src="assets/images/DEV.png" class="logo_header" alt="logo_chris_kazang_dev">
-    </a>
+    <div class="moi">
+        <a href="#accueil">
+            <img src="assets/images/DEV.png" class="logo_header" alt="logo_chris_kazang_dev">
+        </a>
+        <p>Portofolio</p>
+    </div>
     <nav class="nav_bar">
-        <div class="menu">
-            <a>=</a>
-        </div>
+        <button class="menu">☰</button>
         <ul>
             <li><i class="fa-solid fa-house"></i><a href="#home">Accueil</a></li>
             <li> <i class="fa-solid fa-user"></i><a href="#apropos">A propos</a></li>
@@ -38,7 +39,7 @@
                 <div class="fond_hero">
                     <h4>I'M FLUTTER DEVELOPPER</h4>
                     <H1 id="titre">Bonjour, c'est <span>Kazang</span></H1>
-                    <H2>Je cree des applications flutter</H2>
+                    <H2>Je cree des applications mobiles</H2>
                     <p>
                         I'm a passionate flutter developer specializing 
                         in building exceptional digital experiences with modern tehnologie
@@ -52,21 +53,30 @@
                 <i class="fa-solid fa-envelope"></i> -->
 
                 <div class="lien_hero">
-                    <a href="">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-                    <a href="">
-                        <i class="fa-solid fa-envelope"></i>
-                    </a>
-                </div>
-                <div class="button_hero">                    
-                    <div class="flutter_logo" id="fl_btn">
-                        <img src="assets/images/flutter.png" alt="flutter_logo">
-                        <p id="btn_fl"></p>
+                    <div class="button">
+                        <a href="">
+                            <div class="icon"><i class="fa-brands fa-github"></i></div>
+                            <span>GitHub</span>
+                        </a>
                     </div>
-                    <div class="flutter_logo" id="dt_btn">
+                    <div class="button">
+                        <a href="">
+                            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                            <span>Email</span>
+                        </a>
+                    </div>
+                </div>
+                <a href="">
+                        <i class="fa-solid fa-envelope"></i>
+                </a>
+                <div class="button_hero">                    
+                    <div class="flutter_logo">
+                        <img src="assets/images/flutter.png" alt="flutter_logo">
+                        <span>Flutter</span>
+                    </div>
+                    <div class="flutter_logo">
                         <img src="assets/images/Dart.png" alt="flutter_logo">
-                        <p id="btn_fl"></p>
+                        <span>Dart</span>
                     </div>
                 </div>
                 <!-- <i class="fa-brands fa-github"></i>
@@ -81,16 +91,16 @@
             </article>
         </section>
         <section class="section_apropos" id="apropos">
-            <h3>A propos de moi</h1>
+            <h4>A propos de moi</h4>
         </section>
         <section class="section_compétence" id="competence">
-            <h3>Mes compétences</h1>
+            <h4>Mes compétences</h4>
         </section>
         <section class="section_project" id="projet">
-            <h3>Mes project</h1>
+            <h4>Mes project</h4>
         </section>
         <section class="section_contact" id="contact">
-            <h3>Mon contact</h1>
+            <h4>Mon contact</h4>
         </section>
     </main>
     <footer></footer>
