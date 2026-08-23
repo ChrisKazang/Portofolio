@@ -37,6 +37,11 @@ header{
     align-items: center;
     padding: 1rem;
     z-index: 1000;
+    transition: transform 0.3s ease;
+}
+
+.header.hide{
+    transform: translateY(-100%);
 }
 
 .moi{
@@ -67,7 +72,7 @@ header p{
 
 .nav_bar ul{
     display: flex;
-    gap: 1rem;
+    gap: 1.2rem;
     list-style: none;
     align-items: center;
 }
@@ -83,6 +88,10 @@ header p{
     font-size: clamp(1rem,2vw,1.1rem);
     overflow: hidden;
     transition: width 0.3s ease;
+}
+
+.nav_bar li a.active svg{
+    color: var(--couleur_primaire);
 }
 
 .nav_bar li i{
@@ -136,6 +145,7 @@ header p{
 .cv a{
     color: white;
     text-decoration: none;
+    margin-right: 3px;
 }
 
 section{
