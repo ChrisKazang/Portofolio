@@ -50,15 +50,6 @@ header p{
     color: white;
 }
 
-.claire{
-    background: var(--couleur_principale_claire);
-    color: var(--couleur_principale);
-}
-
-.claire_txt{
-    color: var(--couleur_principale);
-}
-
 .logo_header{
     width: clamp(2.5rem,4vw,3rem);
 }
@@ -69,20 +60,41 @@ header p{
     padding-inline: clamp(1rem,4vw,3rem);
     background-color: var(--couleur_primaire_tpr);
     border-radius: 50vw;
-    width: fit-content;
     border: 2px solid var(--couleur_primaire_tpr2);
+    transition: 0.3s;
+    width: fit-content;
 }
 
 .nav_bar ul{
     display: flex;
-    gap: 1.5rem;
+    gap: 1rem;
     list-style: none;
+    align-items: center;
 }
 
-.nav_bar ul a{
+.nav_bar li{
+    overflow: hidden;
+    transition: width 0.3s ease;
+}
+
+.nav_bar li a{
     text-decoration: none;
     color: white;
     font-size: clamp(1rem,2vw,1.1rem);
+    overflow: hidden;
+    transition: width 0.3s ease;
+}
+
+.nav_bar li i{
+    display: inline-block;
+    width: 1.2rem;
+    min-width: 1rem;
+    text-align: center;
+}
+
+.label{
+    transform: translateX(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease, margin-left 0.3s;
 }
 
 .hdr_end{
@@ -109,8 +121,7 @@ header p{
     display: none;
 }
 
-.cv{
-    
+.cv{ 
     color: white;
     padding: clamp(0.5rem,1vw,1rem);
     background:linear-gradient(
@@ -209,25 +220,23 @@ section{
 
 .lien_hero{
     width:100%;
-    display: inline-block;
+    display: flex;
     height: clamp(2rem,6vh,3rem);
     align-items: center;
     gap: 15px;
 }
 
-.button{
-    display: inline-block;
-    height: 50px;
-    width: 50px;
-    float: left;
-    margin: 0 5px;
-    background: var(--couleur_primaire_tpr);
-    border-radius: 20px;
-    cursor: pointer;
+.icon{
+    background-color: var(--couleur_primaire_tpr);
+    padding: 1rem;
+    border-radius: 50vw;
+    height: fit-content;
+    width: fit-content;
+    background-color: var(--couleur_principale);
+    border: 2px solid var(--couleur_primaire_tpr);
 }
 
-
-.lien_hero a svg{
+.icon svg{
     font-size: 2.5rem;
     width:1.5rem;
     height:1.5rem;
@@ -248,7 +257,6 @@ section{
 }
 
 .flutter_logo{
-    
     padding-inline: clamp(0.2rem,2vh,1rem);
     padding-block: clamp(0.2rem,2vh,1rem);
     height: fit-content;
