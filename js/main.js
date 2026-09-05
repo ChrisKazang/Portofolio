@@ -1,14 +1,12 @@
 const header = document.querySelector(".header");
-let lastScrollY =0;
+let lastScrollY = 0;
 window.addEventListener(
     "scroll",
     ()=>{
-        console.log("je scroll");
-        console.log(header);
         if(window.scrollY>lastScrollY){
             header.classList.add("hide");
         } else{
-            header.classList.remove("hide")
+            header.classList.remove("hide");
         }
         lastScrollY=window.scrollY;
     }
