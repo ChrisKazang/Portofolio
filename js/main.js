@@ -1,3 +1,4 @@
+//Montrer et cacher la barre de recherche
 const header = document.querySelector(".header");
 let lastScrollY = 0;
 window.addEventListener(
@@ -37,6 +38,9 @@ const observer = new IntersectionObserver(
     },
     options
 )
-sections.forEach(section=>{
-    observer.observe(section);
-});
+sections.forEach(
+    section =>{
+        observer.observe(section);
+    }
+);
+
