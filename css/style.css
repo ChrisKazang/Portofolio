@@ -247,6 +247,7 @@ section{
     height: clamp(2rem,6vh,3rem);
     align-items: center;
     gap: clamp(10px,25px,30px);
+    margin-bottom: clamp(1rem,3vh,2rem);
 }
 
 .icon{
@@ -279,7 +280,15 @@ section{
    gap: clamp(10px,20px,30px);
    align-items: center;
    justify-content: start;
-   margin-top: clamp(1rem,3vh,2rem);
+}
+.button_hero2{
+   display: flex;
+   width: 100%;
+   height: clamp(3rem,10vh,5rem);
+   gap: clamp(10px,20px,30px);
+   align-items: center;
+   justify-content: start;
+   margin-bottom: clamp(0.5rem,2vh,1rem);
 }
 
 .flutter_logo{
@@ -341,7 +350,12 @@ section{
     height: clamp(3rem,12vh,4rem);
 }
 
+.presentation{
+    margin-top: clamp(1rem,3vh,2rem);
+}
+
 .presentation span{
+
     color: var(--couleur_primaire);
     font-size: clamp(1.3rem, 3.5vw,2.5rem);
     font-weight: bold;
