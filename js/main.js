@@ -1,3 +1,6 @@
+const theme = window.matchMedia('(prefers-color-sheme:dark)');
+
+
 //Montrer et cacher la barre de recherche
 const header = document.querySelector(".header");
 let lastScrollY = 0;
@@ -6,10 +9,15 @@ window.addEventListener(
     ()=>{
         if(window.scrollY>lastScrollY){
             header.classList.add("hide");
-        } else{
+            header.classList.remove("fondHeader");
+        } else if(window.scrollY<lastScrollY&&window.scrollY>0){
+            header.classList.remove("hide");
+            header.classList.add("fondHeader");
+        } else if(window.scrollY===0){
+            header.classList.remove("fondHeader");
             header.classList.remove("hide");
         }
-        lastScrollY=window.scrollY;
+        lastScrollY = window.scrollY;
     }
 )
 
