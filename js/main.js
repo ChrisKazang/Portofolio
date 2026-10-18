@@ -1,8 +1,6 @@
-const theme = window.matchMedia('(prefers-color-sheme:dark)');
-
-
 //Montrer et cacher la barre de recherche
 const header = document.querySelector(".header");
+
 let lastScrollY = 0;
 window.addEventListener(
     "scroll",
