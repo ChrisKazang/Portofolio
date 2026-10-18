@@ -50,13 +50,17 @@
             </li>
         </ul>
     </nav>
-    <!--<div  class="cv">
-        <i class="fa-solid fa-download"></i>
-        <a href="#tlg_cv" id="tlg_cv">Télécharger mon CV</a>
-    </div>-->
 </header>
+<div class="fab">
+    <div class="fab_cv">
+        <i class="fa-solid fa-download"></i>
+        <p>Télécharger mon CV</p>
+    </div>
+</div>
 <body id = "page">
+     
     <main>
+       
         <section class="hero" id="hero">
             <article class = 'hero1'>
                 <div class="fond_hero">
@@ -86,15 +90,15 @@
                 </div>
                 <div class="button_hero">                    
                     <div class="flutter_logo">
-                        <img src="assets/images/flutter.png" alt="flutter_logo">
+                        <img src="assets/images/flutter.svg" alt="flutter_logo">
                         <span>Flutter</span>
                     </div>
                     <div class="flutter_logo">
-                        <img src="assets/images/React.png" alt="react_logo">
+                        <img src="assets/images/react.svg" alt="react_logo">
                         <span>React</span>
                     </div>
                     <div class="flutter_logo">
-                        <img src="assets/images/springBoot.png" alt="sprint_logo">
+                        <img src="assets/images/spring_boot.svg" alt="sprint_logo">
                         <span>Spring <span class="boot">boot</span></span>
                     </div>
                 </div>            
@@ -107,75 +111,168 @@
         </section>
         <section class="section_apropos" id="apropos">
             <h4>A propos de moi</h4>
-            <article class="apropos1">
-                <h2 class="presentation">Je m'appelle <span>Jénovic MAKOK KAZANG</span></h2>
-                <p>Je suis un développeur passionné par la création d'expériences numériques modernes</p>
-                <p>Je m'intéresse particulièrement au développenment d'applications Flutter et au développement web.
-                     J'aime transformer une idée en une interface fonctionnelle, intuitive et agréable à utiliser.
-                </p>
-            </article>
-            <article class="apropos_card">
-                <div class="cardPropos">
+            
+            <div class="article_apropos">
+                <article class="apropos1">
                     <div>
-                        <img src="assets/images/its.png" alt="logo">
-                        <img src="assets/images/UDBL.png" alt="udbl">
-                        <img src="assets/images/espacesis.png" alt="espacesis">
-                        
+                        <h4 class="presentation">Je m'appelle <span>Jénovic MAKOK KAZANG</span></h4>
+                        <p>Je suis un développeur passionné par la création d'expériences numériques modernes</p>
+                        <a href="#contact"><button>Prendre contact</button></a>
                     </div>
-                    <p>Mon parcours a commencer à l'IT SALAMA, ou j'ai développé mes premières compétences en Design en tant qu'imprimeur.</p>
-                    <article class="bas_card_aPropos">
-                        <button>Decouvrir mon parcour</button>
-                        <div>
-                            <img src="" alt="">
-                        </div>
-                    </article>
-                </div>
-                <div class="cardPropos">
-                    <img src="assets\images\UDBL.png" alt="logo">
+                    <img src="assets/images/DEV.png" alt="mon logo">
                     <div>
-                        <p>Je transforme vos idées en Applications, sites web et expérimentations</p>
+                        <h4>Ma vision</h4>
+                        <p>Concevoir des expériences numériques modernes, pensées pour être simples, fluides et mémorable.</p>
                     </div>
-                    <article class="bas_card_aPropos">
-                        <button>Voir mes projets</button>
-                        <div>
-                            <img src="" alt="">
-                        </div>
-                    </article>
-                </div>
-                <div class="cardPropos">
-                    <img src="assets\images\UDBL.png" alt="logo">
+                </article>
+                <div class="bar"></div>
+                <article class="apropos2">
                     <div>
-                        <p>Ma vision est de construire progressivement mon profil de développeur 
-                            full-stack et maîtriser aussi bien la conception d'interfaces que leur développement
+                        <h4>Mes origines</h4>
+                        <h5>Du design d'impression au numérique</h5>
+                        <p>Mon parcours a débuté  à l'IT Salame en tant qu'imprimeur, avant
+                            de poursuivre mes études à l'UDBL ...
                         </p>
-                    </div>
-                </div>
-                <div class="cardPropos">
-                    <img src="assets\images\DEV.png" alt="logo">
-                    <article class="bas_card_aPropos">
-                        <button>Voir ce que j'explore</button>
-                        <div>
-                            <img src="" alt="">
+                        <div class="img_origine">
+                            <img src="assets/images/its.png" alt="its">
+                            <img src="assets/images/UDBL.png" alt="udbl">
+                            <img src="assets/images/espacesis.png" alt="espacesis">
                         </div>
-                    </article>
-                </div>
-            </article>
+                        <button>Voir plus sur mon parcours</button>
+                    </div>
+                    <div>
+                        <h4>Ce que je fais</h4>
+                        <p>Aujourd'hui je transforme des idées complexes en application fluide avec des framework comme
+                            <strong>Flutter</strong>, des sites et applications web avec <strong>React</strong>
+                        </p>
+                        <div class="img_origine">
+                            <img src="assets/images/flutter.svg" alt="flutter">
+                            <img src="assets/images/react.svg" alt="react">
+                        </div>
+                    </div>
+                    <div>
+                        <h4>Vers ou je vais</h4>
+                        <p>Objectif <strong>Full-Stack</strong> : je construits continuellenment mon profil pour maîtriser l'intégralité de la chaîne de développement</p>
+                        <img src="assets/images/spring_boot.svg" alt="">
+                    </div>
+                </article>
+            </div>
         </section>
         <section class="section_compétence" id="competence">
             <h4>Mes compétences</h4>
-            <article class="container_card">
-                <div class="card_skills">
-                    <img src="assets/images/flutter.png" alt="flutter">
-                    <span>Flutter</span>
+            <h5>Technologies & Langages</h5>
+            <article>
+                <h6>Framework & Core</h6>
+                <div class="divider"></div>
+                <div class="skills">
+                    <div>
+                        <img src="assets/images/flutter.svg" alt="flutter">
+                        <span>Flutter</span>
+                    </div>
+                    <div>
+                        <img src="assets/images/react.svg" alt="react">
+                        <span>React</span>
+                    </div>
+                    <div>
+                        <img src="assets/images/spring_boot.svg" alt="spring-boot">
+                        <span>Spring Boot</span>
+                    </div>
+                    <div>
+                        <img src="assets/images/mysql.svg" alt="mysql">
+                        <span>MySql</span>
+                    </div>
+                    <div>
+                        <img src="assets/images/android-studio-icon.svg" alt="mysql">
+                        <span>Android Studio</span>
+                    </div>
+                    <div>
+                        <img src="assets/images/vscode.svg" alt="mysql">
+                        <span>VS Code</span>
+                    </div>
+                    <div>
+                        <img src="assets/images/pycharm.svg" alt="pycharm">
+                        <span>Pycharm</span>
+                    </div>
+
                 </div>
-                <div class="card_skills">
-                    <img src="assets/images/React.png" alt="React">
-                    <span>React</span>
+                <h6>Langage</h6>
+                <div class="divider"></div>
+                <div class="skills">
+                    <div>
+                        <img src="assets/images/dart.svg" alt="dart">
+                        <span>Dart</span>
+                    </div>
+                    <div>
+                        <img src="assets/images/javascript-light.svg" alt="javascript">
+                        <span>JavaScript</span>
+                    </div>
+                    <div>
+                        <img src="assets/images/java.svg" alt="java">
+                        <span>Java</span>
+                    </div>
+                     <div>
+                        <img src="assets/images/sql.svg" alt="sql">
+                        <span>SQL</span>
+                    </div>
+                     <div>
+                        <img src="assets/images/html-light.svg" alt="html">
+                        <span>HTML5</span>
+                    </div>
+                     <div>
+                        <img src="assets/images/css-light.svg" alt="java">
+                        <span>CSS3</span>
+                    </div>
+                     
                 </div>
-                <div class="card_skills">
-                    <img src="assets/images/springBoot.png" alt="React">
-                    <span>Spring boot</span>
+                <h6>Design UI/UX, Presentation</h6>
+                <div class="divider"></div>
+                <div class="skills">
+                    <div>
+                        <img src="assets/images/figma.svg" alt="figma">
+                        <span>Figma</span>
+                    </div>
+                    <div>
+                        <img src="assets/images/photoshop.svg" alt="photoshop">
+                        <span>Photoshop</span>
+                    </div>
+                     <div>
+                        <img src="assets/images/illustrator.svg" alt="illustrator">
+                        <span>Illustrator</span>
+                    </div>
+                     <div>
+                        <img src="assets/images/blender-svgrepo-com.svg" alt="blender">
+                        <span>blender</span>
+                    </div>
+                    <div>
+                        <img src="assets/images/office.svg" alt="offi">
+                        <span>Suite Office</span>
+                    </div>
                 </div>
+                <h6>Base langage</h6>
+                <div class="divider"></div>
+                <div class="skills">
+                    <div>
+                        <img src="assets/images/python.svg" alt="python">
+                        <span>Python</span>
+                    </div>
+                    <div>
+                        <img src="assets/images/julia.svg" alt="julia">
+                        <span>Julia</span>
+                    </div>
+                     <div>
+                        <img src="assets/images/c.svg" alt="c">
+                        <span>Langage C</span>
+                    </div>
+                    <div>
+                        <img src="assets/images/c-sharp.svg" alt="c-sharp">
+                        <span>Langage C#</span>
+                    </div>
+                     <div>
+                        <img src="assets/images/vba.svg" alt="vba">
+                        <span>VBA</span>
+                    </div>
+                </div>
+                
             </article>
         </section>
         <section class="section_project" id="projet">

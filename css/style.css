@@ -26,6 +26,13 @@
 html{
     scroll-behavior: smooth;
     overflow-x: hidden;
+    position: relative;
+}
+
+body{
+    background-color: var(--couleur_principale);
+    font-family: "Alpino",sans-serif;
+    overflow-x: hidden
 }
 
 header{
@@ -146,28 +153,46 @@ header p{
     display: none;
 }
 
-.cv{ 
-    color: white;
-    padding: clamp(0.5rem,1vw,1rem);
-    background:linear-gradient(
-        90deg,
-        rgb(79, 0, 153),rgb(44, 1, 154)
-    );
-    border-radius: 10px;
-    border: none;
-    cursor: pointer;
+.fab{
+    height: 3.5rem;
+    width: 13rem;
+    bottom: 2%;
+    right: 0.5%;
+    position: fixed;
+    z-index: 1000;
 }
 
-.cv a{
+.fab_cv{
+    background: linear-gradient(
+        90deg,
+        var(--couleur_primaire),
+        rgb(93, 0, 255)
+    );
+    width: 10rem;
+    height: 3rem;
+    border-radius: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     color: white;
-    text-decoration: none;
-    margin-right: 3px;
+    border: 1px solid var(--couleur_primaire_tpr3);
+    transition: 0.3s cubic-bezier(0.445, 0.05, 0.55, 0.95);
+}
+
+.fab_cv:hover{
+    transform: scale(1.1);
+
+}
+
+.fab_cv p{
+    color: white;
 }
 
 section{
     width: 100%;
     min-height: 100vh;
-    padding: clamp(1.2rem,6vw,2.2rem);
+    padding-inline: clamp(2rem,12vw,3rem);
+    padding-block: clamp(0.8rem,1.8vw,1.5rem);
     color: white;
     border-top: 3px solid rgb(7, 0, 37);
 }
@@ -185,7 +210,7 @@ section{
     display:flex;
     flex-direction: column;
     margin-top:auto;
-    margin-bottom: clamp(4rem,15vh,6rem);
+    margin-bottom: clamp( 1rem,3vh,2rem);
 }
 
 .hero1 span{
@@ -197,10 +222,12 @@ section{
 
 .hero1 h2 { margin-bottom: 0.5rem; }
 
-
-
 .fond_hero{
     position: relative;
+}
+
+.titre{
+    margin-top: 1rem;
 }
 
 .hero2{
@@ -222,8 +249,6 @@ section{
     margin-top: auto;
     position: relative;
 }
-
-
 
 .fond_hero::after{
     content: '';
@@ -286,12 +311,11 @@ section{
 
 .button_hero{
    display: flex;
-   width: 75%;
    height: clamp(3rem,10vh,5rem);
    gap: clamp(10px,20px,30px);
    align-items: center;
    justify-content: start;
-   margin-bottom: clamp(0.5rem,2vh,1rem);
+   margin-bottom: 2.5rem;
 }
 .button_hero2{
    display: flex;
@@ -305,7 +329,7 @@ section{
 .flutter_logo{
     padding: 0.6rem 1.6rem;
     background-color: var(--couleur_principale_tpr);
-    border: 2px solid var(--couleur_primaire_tpr);
+    border: 1.5px solid var(--couleur_primaire_tpr);
     align-items: center;
     display: flex;
     border-radius: 1rem;
@@ -328,6 +352,7 @@ section{
 .flutter_logo span{
     color: white;
     font-size: clamp(1rem,2vw,1rem);
+    display: flex;
     font-weight: 500;
     margin-left: 10px;
 }
@@ -339,103 +364,120 @@ section{
     flex-direction: column;
 }
 
+.section_apropos h4{
+    margin-bottom: clamp(0.2rem,1vw,0.5rem);
+}
+
+.apropos1{
+    width: 40%;
+    padding: 1rem;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+
+.apropos1 h4{
+    font-size: clamp(0.7rem,5vw, 1.3rem)
+}
+
+.apropos1 img{
+    width: 10rem;
+    margin-bottom: 3rem;
+}
+
+.apropos1 span{
+    color: white;
+}
+
+.article_apropos{
+    display: flex;
+}
 
 .apropos1 p{
     padding-bottom: 0;
+    margin-bottom: 2rem;
+}
+
+.apropos1 button{
+    background-color: var(--couleur_primaire);
+    border: none;
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 100vw;
+    margin-bottom: 1rem;
+}
+
+.bar{
+    width: 2px;
+    background-color: var(--couleur_primaire_tpr);
 }
 
 .apropos2{
     display: flex;
-}
-
-.apropos2 article{
-    height: clamp(3rem,12vh,4rem);
-}
-
-.presentation{
-    margin-top: clamp(1rem,3vh,2rem);
-}
-
-.presentation span{
-    color: var(--couleur_primaire);
-    font-size: clamp(1.3rem, 3.5vw,2.5rem);
-    font-weight: bold;
-}
-
-.apropos_card{
-    width: 100%;
-    padding-top: clamp(2rem, 6vh,3rem);
-    display: flex;
-    gap: 10px;
-}
-
-.cardPropos{
-    width: 25%;
-    padding: clamp(1rem,3vh,2rem);
-    border: 1px solid var(--couleur_primaire_tpr2);
-    border-radius: 30px;
-    display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    align-items: start;
+    padding: 1rem;
+    width: 60%;
+}
+
+.apropos2 img{
+    width: 2rem;
+    height: 2rem;
+}
+
+.img_origine{
+    display: flex;
+    gap: 30px;
+}
+
+.apropos2 button{
+    margin-top: 1.3rem;
+    border-style: none;
+    font-family: "Alpino";
+    background: none;
+    color: var(--couleur_primaire);
+    font-weight: 400;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+
+.section_compétence img{
+    width: 2rem;
+}
+
+.skills{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    gap:clamp(0.5rem,3vw,1rem);
+     flex-wrap: wrap;
+}
+
+.divider{
+    height: 0.3px;
+    background-color: rgba(240, 248, 255, 0.146);
+}
+
+.skills div{
+    display: flex;
+   
+    justify-content: center;
+    align-items: center;
+    background-color: var(--couleur_principale_tpr);
+    gap: 4px;
+    padding: clamp(0.2rem,1vh,0.5rem) clamp(1rem,6vw,1.7rem);
+    border: 1.5px solid var(--couleur_primaire_tpr);
+    border-radius: 50vh;
+    box-shadow: 5px 5px 10px rgba(8, 0, 39, 0.244);
     transition: 0.3s;
 }
 
-.cardPropos:hover{
-    transform: scale(1.03);
-}
-
-.cardPropos div{
-    display: flex;
-    justify-content: space-between;
-}
-
-.cardPropos img{
-    width: clamp(4rem,12vw,5rem);
-}
-
-.cardPropos button{
-    background-color: var(--couleur_primaire);
-    border: 1px solid var(--couleur_primaire_tpr);
-    color: white;
-    padding: clamp(0.2rem,1vw,0.5rem);
-    border-radius: 10px;
-}
-
-
-.bas_card_aPropos{
-    display: flex;
-}
-
-.section_compétence{
-    display: flex;
-    flex-direction: column;
-}
-
-.container_card{
-    display:grid;
-    
-}
-
-.card_skills{
-    display: flex;
-    align-items: center;
-    width: 100%;
-    height:5rem;
-    background-color: var(--couleur_primaire_tpr);
-    padding: clamp(0.5rem,2vw,1rem);
-    border-radius: 20px;
-    border: 2px solid var(--couleur_primaire_tpr);
-    margin: clamp(0.2rem,1vh,0.5rem);
-}
-
-.card_skills span{
-    font-size: clamp(1rem,2vw,1.5rem);
-    margin-left: clamp(0.3rem,1.5vw,0.7rem);
-}
-
-.card_skills img{
-   
-    height: clamp(1rem,6vw,3rem);
+.skills div:hover{
+    transform: scale(1.14);
+    box-shadow: 5px 5px 20px rgba(8, 0, 39, 0.413);
 }
 
 h1{
@@ -471,17 +513,30 @@ h4{
     gap: 8px;
 }
 
-p{
-    font-size: clamp(1.1rem,0.8vw,0.2rem);
-    color: rgba(255, 255, 255, 0.518);
+h5{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding-block: clamp(0.5rem,2vh,1.5rem);
+}
+br{
+    color: red;
+    line-height: 1rem;
+}
+
+h6{
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
     padding-block: clamp(0.5rem,2vh,1.5rem);
 }
 
-body{
-    background-color: var(--couleur_principale);
-    font-family: "Alpino",sans-serif;
-    overflow-x: hidden;
+p{
+    font-size: clamp(1.1rem,0.8vw,0.2rem);
+    color: rgba(255, 255, 255, 0.518);
+    padding-block: clamp(0.3rem,1.3vh,1rem);
 }
+
 @media (max-width : 1000px){
     .nav_bar{
         background: none;
@@ -520,6 +575,7 @@ body{
     }
     section{
         display: flex;
+        padding: 1rem;
     }
 
     p{
@@ -558,7 +614,7 @@ body{
 
     .hero1{
         width: 100%;
-
+        align-items: center;
     }
 
     .hero2{
@@ -594,23 +650,34 @@ body{
     }
 
     .button_hero{
-        display: flex;
+        display: flex; 
+        scale: 0.7;  
         justify-content: start;
         gap: clamp(10px,4vw,20px);
-        margin-bottom: 0.01rem;
     }
 
-    .apropos_card{
+    .flutter_logo span{
+        font-weight: 100;
+    }
+    .article_apropos{
+        flex-direction: column;
+    }
+
+    .apropos1{
+        width: 100%;
+    }
+
+    .apropos2{
+        width: 100%;
+    }
+
+    .section_compétence{
         display: flex;
         flex-direction: column;
     }
 
-    .cardPropos{
-        width: 100%;
-        border-radius: 30px;
-    }
-
-    .cardPropos button{
-        padding: 0.5rem;
+    .section_compétence article{
+        display: flex;
+        flex-direction: column;
     }
 }
